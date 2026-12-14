@@ -1,4 +1,4 @@
 # hello-world
 My first GitHub repository
 <br>
-Author - Amita
+Author - Amita Makani
